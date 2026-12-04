@@ -73,8 +73,10 @@ h2{font-size:22px;margin:40px 0 4px}
 .go{margin:6px 0 34px}
 .tot{display:flex;flex-wrap:wrap;align-items:center;gap:8px 14px;margin:0 0 4px}
 .tot b{font-size:clamp(30px,6vw,42px);font-weight:900;background:#fff3a8;color:#16181a;padding:0 12px;line-height:1.3}
-.tot span{font-size:15px;font-weight:700;white-space:nowrap}
-.tot span i{font-style:normal;font-weight:400;color:var(--mute)}
+.tot ul{display:flex;flex-wrap:wrap;gap:2px 18px;list-style:none;margin:0;padding:0;font-size:15px}
+.tot li{white-space:nowrap;color:var(--mute)}
+.tot li em{font-style:normal;font-weight:700;color:var(--ink)}
+.tl time i{font-style:normal;font-size:.58em}
 .trip{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,360px),1fr));gap:22px 40px;margin-top:18px;align-items:start}
 .day{border-top:4px solid var(--ink);padding-top:8px}
 .day h3{font-size:22px;font-weight:900;margin:0 0 12px}.day h3 small{font-size:14px;color:var(--mute);font-weight:700}
@@ -91,9 +93,12 @@ h2{font-size:22px;margin:40px 0 4px}
 .won{font-style:normal;font-weight:900;font-size:17px;background:#fff3a8;color:#16181a;padding:0 8px;white-space:nowrap}
 .how a{color:inherit}
 @media(max-width:620px){
- .tl .st{grid-template-columns:84px minmax(0,1fr) auto}
- .tl time{font-size:22px}
- .tl .leg{margin-left:30px;padding-left:62px}
+ .tot{display:block}.tot b{display:inline-block;margin-bottom:8px}
+ .tl .st{grid-template-columns:72px minmax(0,1fr)}
+ .tl .st .won{grid-column:2;justify-self:start;margin-top:5px}
+ .tl time{font-size:21px}
+ .tl .leg{margin-left:24px;padding:9px 0 9px 55px;flex-wrap:wrap;gap:5px 10px}
+ .tl .leg .won{margin-left:auto}
 }
 @media(max-width:760px){.maps{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:620px){
@@ -113,7 +118,7 @@ h2{font-size:22px;margin:40px 0 4px}
  <p class="sub">1/15~18 · 혼자 · 순서는 청결 → 1박 6만 이내 → 台中역 근처 · 큰 숫자 = 세 사이트 중 가장 싼 1박(세금 포함) · 2026-12-03 기준</p>
 
  <div class="go">
-  <div class="tot"><b>약 45만 원</b><span>비행기 223,197 <i>+</i> 기차 23,000 <i>+</i> 택시 약 3만 <i>+</i> 숙소 3박 174,055</span></div>
+  <div class="tot"><b>약 45만 원</b><ul><li>비행기 <em>223,197</em></li><li>기차 <em>23,000</em></li><li>택시 <em>약 3만</em></li><li>숙소 3박 <em>174,055</em></li></ul></div>
   <div class="trip">
    <section class="day"><h3>가는 날 <small>1/15 금 · 타이중 직항</small></h3>
     <ol class="tl">
@@ -121,11 +126,11 @@ h2{font-size:22px;margin:40px 0 4px}
      <li class="leg air"><span><b>비행기</b> · 타이거항공 직항 · 2시간 15분</span><em class="won">80,297원</em></li>
      <li class="st"><time>21:35</time><b>타이중 공항 도착</b></li>
      <li class="leg"><span><b>택시</b> · 약 30~40분 · 국제선 B1에서 탄다<small class="alt">버스로 가면 333 · 500번 · 약 50분 · 약 2,400원 · 막차 시간은 타기 전에 확인</small></span><em class="won">약 3만 원</em></li>
-     <li class="st"><time>22:40쯤</time><b><a href="https://www.booking.com/hotel/tw/lu-de-xing-lu-guo-ji-qing-nian-lu-guan-tai-zhong-zhan-qian-guan.ko.html?checkin=2027-01-15&checkout=2027-01-18&group_adults=1&no_rooms=1&selected_currency=KRW" target="_blank" rel="noopener">노르덴 루더</a><small>트윈룸 · 台中역에서 300 m</small></b><em class="won">3박 174,055원</em></li>
+     <li class="st"><time>22:40<i>쯤</i></time><b><a href="https://www.booking.com/hotel/tw/lu-de-xing-lu-guo-ji-qing-nian-lu-guan-tai-zhong-zhan-qian-guan.ko.html?checkin=2027-01-15&checkout=2027-01-18&group_adults=1&no_rooms=1&selected_currency=KRW" target="_blank" rel="noopener">노르덴 루더</a><small>트윈룸 · 台中역에서 300 m</small></b><em class="won">3박 174,055원</em></li>
     </ol></section>
    <section class="day"><h3>오는 날 <small>1/18 월 · 고속철 타고 타오위안 공항</small></h3>
     <ol class="tl">
-     <li class="st"><time>9:30쯤</time><b>노르덴 루더 출발<small>台中역까지 걸어서 300 m</small></b></li>
+     <li class="st"><time>9:30<i>쯤</i></time><b>노르덴 루더 출발<small>台中역까지 걸어서 300 m</small></b></li>
      <li class="leg"><span><b>기차</b> · 台中역 → 新烏日역 · 약 10~15분</span></li>
      <li class="st"><time>10:32</time><b>고속철 타이중역 출발<small>新烏日역에서 내리면 바로</small></b></li>
      <li class="leg hsr"><span><b>고속철</b> · 37분</span><em class="won">21,600원</em></li>
